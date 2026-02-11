@@ -1,15 +1,15 @@
 <h1 align="center">Hi 👋, I'm AMMAR FATANI</h1>
 <h3 align="center">A passionate Full Stack Developer from Pakistan</h3>
 
-- 🔭 I’m currently working on **Micro-Learning Quiz Platform**
+- 🔭 I’m currently working on **Nest.js project**
 
-- 🌱 I’m currently learning **Next.js, TypeScript and Python**
+- 🌱 I’m currently learning **Next.js, TypeScript and Nest.js**
 
 - 💬 Ask me about **React, JavaScript, Tailwind CSS, Node.js, PostgreSQL**
 
 - 📫 How to reach me **fataniammar188@gmail.com**
 
-- 📄 Know about my experiences [file:///C:/Users/DT/Downloads/CV(n).pdf](file:///C:/Users/DT/Downloads/CV(n).pdf)
+- 📄 Know about my experiences [file:///C:/Users/DT/Downloads/CV(n).pdf](file:///C:/Users/DT/Downloads/CV(updated).pdf)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
