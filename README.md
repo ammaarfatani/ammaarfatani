@@ -9,7 +9,7 @@
 
 - 📫 How to reach me **fataniammar188@gmail.com**
 
-- 📄 Know about my experiences [[file:///C:/Users/DT/Downloads/CV(n).pdf](file:///C:/Users/DT/Downloads/CV(updated).pdf)](https://linkedin.com/in/linkedin.com/in/ammar-afzal-fatani-b04970292)
+- 📄 Know about my experiences https://linkedin.com/in/linkedin.com/in/ammar-afzal-fatani-b04970292
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
