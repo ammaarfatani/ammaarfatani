@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm AMMAR FATANI</h1>
 <h3 align="center">A passionate Full Stack Developer from Pakistan</h3>
 
-- 🔭 I’m currently working on **Nest.js project**
+- 🔭 I’m currently working on **Nest.js & Nest.js project**
 
-- 🌱 I’m currently learning **Next.js, TypeScript and Nest.js**
+- 🌱 I’m currently learning **Next.js, Nest.js, TypeScript and Nest.js**
 
 - 💬 Ask me about **React, JavaScript, Tailwind CSS, Node.js, PostgreSQL**
 
